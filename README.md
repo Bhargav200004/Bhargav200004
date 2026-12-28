@@ -20,7 +20,7 @@ Currently, I'm building modern mobile apps and robust APIs while continuously le
 
 ### 🚀 Featured Projects
 
-* **[Cine Suggest App](https://github.com/Bhargav200004/CineSuggest_web) | [Live Demo](https://cinesuggestweb-production.up.railway.app/)** | *Python, FastAPI, PostgreSQL, SVD + KNN*
+* **[Cine Suggest App](https://github.com/Bhargav200004/CineSuggest_web) | [Live Demo](https://cine-suggest-web.vercel.app/)** | *Python, FastAPI, PostgreSQL, SVD + KNN*
     * Built a modular movie recommendation backend featuring JWT authentication and consistent schema validation.
     * Implemented a hybrid recommendation pipeline combining Matrix Factorization (SVD) and Nearest Neighbors (KNN) for highly accurate movie suggestions.
 * **[Apartment Security App](https://github.com/Bhargav200004/ApartmentSecurity)** | *Kotlin, Jetpack Compose, Firebase*
